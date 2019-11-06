@@ -12,7 +12,7 @@
 3. 메일 목록을 사용자 입맛에 맞게 볼 수 있다.
 
 ## 기능 목록
-- https://docs.google.com/spreadsheets/d/18ZN7nae42eTuZcYPfB8H5yR_VzxCTVyE8_JS-o5YuTM/edit?ts=5dc27f71#gid=0
+- https://docs.google.com/spreadsheets/d/18ZN7nae42eTuZcYPfB8H5yR_VzxCTVyE8_JS-o5YuTM/edit?usp=sharing
 
 ## 개발 환경
 ### 필요한 기술
