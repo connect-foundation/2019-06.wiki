@@ -125,10 +125,10 @@ module.exports = {
 
 - master
   - fe
-    - release
-    - develop: 승인받은 feature들만 merge되는 branch 
-    - feature
-    - hotfix
+    - release: 이번 출시 버전을 준비하는 브랜치
+    - develop: 승인받은 feature들만 merge되는 브랜치 
+    - feature: 기능을 개발하는 브랜치
+    - hotfix: 출시 버전에 발생한 버그를 급하게 수정하는 브랜치
   - be
     - release
     - develop
