@@ -125,12 +125,12 @@ module.exports = {
 
 - master
   - fe
-    - deploy
+    - release
     - develop: 승인받은 feature들만 merge되는 branch 
     - feature
     - hotfix
   - be
-    - deploy
+    - release
     - develop
     - feature
     - hotfix
