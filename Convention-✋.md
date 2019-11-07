@@ -135,5 +135,5 @@ module.exports = {
     - feature
     - hotfix
 
-[참고](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
+- [참고](http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
 
