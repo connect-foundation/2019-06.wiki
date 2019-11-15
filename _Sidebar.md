@@ -13,6 +13,7 @@
 	<ul>
 		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Idea-Planning-%F0%9F%93%91'>Idea Planning 📑</a></li>
 		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Database-design-%F0%9F%93%9A'>Database Design 📚</a></li>
+		<li><a href='https://docs.google.com/spreadsheets/d/18ZN7nae42eTuZcYPfB8H5yR_VzxCTVyE8_JS-o5YuTM/edit?ts=5dc27f71#gid=0'>기능 목록 📝</a></li>
 	</ul>
 </details>
 
