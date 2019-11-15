@@ -7,5 +7,5 @@
 - 성재호 : [@jonghwajoa](https://github.com/jonghwajoa)
 - 배형진 : [@BuildTheTruth](https://github.com/BuildTheTruth)
 ## Documentes
-- ### Blog : https://velog.io/@daitnu/series
-- ### Notion : https://www.notion.so/4cb28cc24111437b93c9b09061efb1cb
+- ### [Blog](https://velog.io/@daitnu/series)
+- ### [Notion](https://www.notion.so/4cb28cc24111437b93c9b09061efb1cb)
