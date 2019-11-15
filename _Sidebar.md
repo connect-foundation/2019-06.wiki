@@ -26,6 +26,23 @@ Daitnu
 
 <details> 
 	<summary>데일리 스크럼</summary> 
+	<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191104(%EC%9B%94)-%F0%9F%98%8A'>데일리스크럼 191104(월) 😊</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191105(%ED%99%94)-%F0%9F%98%8B'>데일리스크럼 191105(화) 😋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191106(%EC%88%98)-%F0%9F%98%83'>데일리스크럼 191106(수) 😃</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191107(%EB%AA%A9)-%F0%9F%98%84'>데일리스크럼 191107(목) 😄</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191108(%EA%B8%88)-%F0%9F%98%8D'>데일리스크럼 191108(금) 😍</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191111(%EC%9B%94)-%F0%9F%98%8A'>데일리스크럼 191111(월) 😊</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191112(%ED%99%94)-%F0%9F%98%8B'>데일리스크럼 191112(화) 😋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191113(%EC%88%98)-%F0%9F%98%83'>데일리스크럼 191113(수) 😃</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191114(%EB%AA%A9)-%F0%9F%98%84'>데일리스크럼 191114(목) 😄</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191115(%EA%B8%88)-%F0%9F%98%8D'>데일리스크럼 191115(금) 😍</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191118(%EC%9B%94)-%F0%9F%98%8A'>데일리스크럼 191118(월) 😊</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191119(%ED%99%94)-%F0%9F%98%8B'>데일리스크럼 191119(화) 😋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191120(%EC%88%98)-%F0%9F%98%83'>데일리스크럼 191120(수) 😃</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191121(%EB%AA%A9)-%F0%9F%98%84'>데일리스크럼 191121(목) 😄</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191122(%EA%B8%88)-%F0%9F%98%8D'>데일리스크럼 191122(금) 😍</a></li>
+	</ul>
 </details>
 
 <details> 
