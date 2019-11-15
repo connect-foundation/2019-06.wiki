@@ -10,6 +10,10 @@
 
 <details> 
 	<summary>계획</summary> 
+	<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Idea-Planning-%F0%9F%93%91'>Idea Planning 📑</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Database-design-%F0%9F%93%9A'>Database Design 📚</a></li>
+	</ul>
 </details>
 
 <details> 
