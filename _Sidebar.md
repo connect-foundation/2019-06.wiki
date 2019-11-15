@@ -1,4 +1,4 @@
-Daitnu!
+Daitnu
 
 <details> 
 	<summary>규칙</summary> 
