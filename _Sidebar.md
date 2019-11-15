@@ -1,10 +1,5 @@
 Rule & Convention
 
-<ul>
-<li>
-	dsa
-</li>
-<li>
-	dsa
-</li>
-</ul>
+- 1
+- 2 
+- 3 
