@@ -3,8 +3,8 @@
 <details> 
 	<summary>규칙</summary> 
 	<ul>
-		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Convention-%E2%9C%8B'>Convention ✋</a></li>
-		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Ground-Rule-%E2%9C%8B'>Ground Rule ✋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Convention-%E2%9C%8B' target="_blank">Convention ✋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Ground-Rule-%E2%9C%8B' target="_blank">Ground Rule ✋</a></li>
 	</ul>
 </details>
 
