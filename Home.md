@@ -1,2 +1,76 @@
-Welcome to the 2019-06 wiki!
-하위^^
+Daitnu
+
+<details> 
+	<summary>규칙</summary> 
+	<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Convention-%E2%9C%8B'>Convention ✋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Ground-Rule-%E2%9C%8B'>Ground Rule ✋</a></li>
+	</ul>
+</details>
+
+<details> 
+	<summary>계획</summary> 
+	<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Idea-Planning-%F0%9F%93%91'>Idea Planning 📑</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Database-design-%F0%9F%93%9A'>Database Design 📚</a></li>
+		<li><a href='https://docs.google.com/spreadsheets/d/18ZN7nae42eTuZcYPfB8H5yR_VzxCTVyE8_JS-o5YuTM/edit?ts=5dc27f71#gid=0'>Feature List 📝</a></li>
+	</ul>
+</details>
+
+<details> 
+	<summary>주간회고</summary> 
+<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8'>2주차 📑</a></li>
+	</ul>
+</details>
+
+<details> 
+	<summary>데일리 스크럼</summary> 
+	<ul>
+		<details> 
+			<summary>1주차</summary>
+				<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191104(%EC%9B%94)-%F0%9F%98%8A'>191104(월) 😊</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191105(%ED%99%94)-%F0%9F%98%8B'>191105(화) 😋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191106(%EC%88%98)-%F0%9F%98%83'>191106(수) 😃</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191107(%EB%AA%A9)-%F0%9F%98%84'>191107(목) 😄</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191108(%EA%B8%88)-%F0%9F%98%8D'>191108(금) 😍</a></li>
+				</ul>
+			</details>
+		<details> 
+			<summary>2주차</summary>
+				<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191111(%EC%9B%94)-%F0%9F%98%8A'>191111(월) 😊</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191112(%ED%99%94)-%F0%9F%98%8B'>191112(화) 😋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191113(%EC%88%98)-%F0%9F%98%83'>191113(수) 😃</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191114(%EB%AA%A9)-%F0%9F%98%84'>191114(목) 😄</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191115(%EA%B8%88)-%F0%9F%98%8D'>191115(금) 😍</a></li>
+				</ul>
+			</details>
+		<details> 
+			<summary>3주차</summary>
+				<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191118(%EC%9B%94)-%F0%9F%98%8A'>191118(월) 😊</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191119(%ED%99%94)-%F0%9F%98%8B'>191119(화) 😋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191120(%EC%88%98)-%F0%9F%98%83'>191120(수) 😃</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191121(%EB%AA%A9)-%F0%9F%98%84'>191121(목) 😄</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191122(%EA%B8%88)-%F0%9F%98%8D'>191122(금) 😍</a></li>
+				</ul>
+		</details>
+	</ul>
+</details>
+
+<details> 
+	<summary>개발노트</summary> 
+	<ul>
+		<li><a href='https://velog.io/@daitnu/1.-%EA%B0%9C%EB%B0%9C%EB%85%B8%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-epk2phia96'>1주차 	👨‍💻</a></li>
+		<li><a href=''>2주차 👨‍💻</a></li>
+	</ul>
+</details>
+
+<details> 
+	<summary>데모 & 기술공유</summary> 
+<ul>
+		<li><a href='https://drive.google.com/file/d/1gzftGJSuwXvvLNdj2Hs1Xe4lHBSU8BcX/view'>2주차 PPT	👨‍💻</a></li>
+	</ul>
+</details>
