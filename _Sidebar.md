@@ -1,6 +1,17 @@
 다햇누!
 
 <details> 
+	<summary>규칙</summary> 
+	<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/Convention-%E2%9C%8B'>Convention ✋</a></li>
+	</ul>
+</details>
+
+<details> 
+	<summary>계획</summary> 
+</details>
+
+<details> 
 	<summary>주간회고</summary> 
 </details>
 
@@ -13,5 +24,5 @@
 </details>
 
 <details> 
-	<summary>기술공유</summary> 
+	<summary>데모 & 기술공유</summary> 
 </details>
