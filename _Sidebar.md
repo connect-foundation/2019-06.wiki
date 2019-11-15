@@ -27,6 +27,11 @@
 
 <details> 
 	<summary>개발노트</summary> 
+	<ul>
+		<li><a href='https://velog.io/@daitnu/1.-%EA%B0%9C%EB%B0%9C%EB%85%B8%ED%8A%B8-1%EC%A3%BC%EC%B0%A8-epk2phia96'>개발노트 1주차 👨‍💻</a></li>
+		<li><a href=''>개발노트 2주차 👨‍💻</a></li>
+
+	</ul>
 </details>
 
 <details> 
