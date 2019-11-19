@@ -74,3 +74,10 @@ Daitnu
 		<li><a href='https://drive.google.com/file/d/1gzftGJSuwXvvLNdj2Hs1Xe4lHBSU8BcX/view'>2주차 PPT	👨‍💻</a></li>
 	</ul>
 </details>
+
+<details> 
+	<summary>회의</summary> 
+	<ul>
+		<li>2주차</li>
+	</ul>
+</details>
