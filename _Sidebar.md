@@ -21,6 +21,8 @@ Daitnu
 	<summary>주간회고</summary> 
 <ul>
 		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8'>2주차 📑</a></li>
+<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8'>3주차 📑</a></li>
+
 	</ul>
 </details>
 
