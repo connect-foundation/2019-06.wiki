@@ -71,6 +71,7 @@ Daitnu
 	<summary>데모 & 기술공유</summary> 
 <ul>
 		<li><a href='https://drive.google.com/file/d/1gzftGJSuwXvvLNdj2Hs1Xe4lHBSU8BcX/view'>2주차 PPT	👨‍💻</a></li>
+<li><a href='https://drive.google.com/open?id=1qOEtP04hv4hMoAb0bfdc9JPb-AIsLpUm1hnUZMbOq9o'>3주차 PPT	👨‍💻</a></li>
 	</ul>
 </details>
 
