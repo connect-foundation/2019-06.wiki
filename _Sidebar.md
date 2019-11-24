@@ -56,6 +56,17 @@ Daitnu
 		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191122(%EA%B8%88)-%F0%9F%98%8D'>191122(금) 😍</a></li>
 				</ul>
 		</details>
+
+	<details> 
+			<summary>4주차</summary>
+				<ul>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191125(%EC%9B%94)-%F0%9F%98%8A'>191125(월) 😊</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191126(%ED%99%94)-%F0%9F%98%8B'>191126(화) 😋</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191127(%EC%88%98)-%F0%9F%98%83'>191127(수) 😃</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191128(%EB%AA%A9)-%F0%9F%98%84'>191128(목) 😄</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191129(%EA%B8%88)-%F0%9F%98%8D'>191129(금) 😍</a></li>
+				</ul>
+		</details>
 	</ul>
 </details>
 
