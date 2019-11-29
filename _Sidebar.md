@@ -122,6 +122,8 @@ Daitnu
 <details> 
 	<summary>데모 & 기술공유</summary> 
 	<ul>
+
+<li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4'>데모 시나리오📺</a></li>
 		<li><a href='https://drive.google.com/file/d/1gzftGJSuwXvvLNdj2Hs1Xe4lHBSU8BcX/view'>2주차 PPT	👨‍💻</a></li>
 		<li><a href='https://drive.google.com/open?id=1qOEtP04hv4hMoAb0bfdc9JPb-AIsLpUm1hnUZMbOq9o'>3주차 PPT	👨‍💻</a></li>
 	</ul>
