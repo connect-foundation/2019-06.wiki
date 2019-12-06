@@ -131,9 +131,7 @@ Daitnu
           <li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-191213(%EA%B8%88)-%F0%9F%98%8D'>191213(금)😍</a></li>
         </ul>
       </details>
-
-    </ul>
-  </details>
+ </details>
 
 
 <details> 
