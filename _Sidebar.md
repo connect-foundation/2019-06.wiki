@@ -136,7 +136,9 @@ Daitnu
 	<ul>
 
 <li><a href='https://github.com/connect-foundation/2019-06/wiki/%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4'>데모 시나리오📺</a></li>
-		<li><a href='https://drive.google.com/file/d/1gzftGJSuwXvvLNdj2Hs1Xe4lHBSU8BcX/view'>2주차 PPT	👨‍💻</a></li>
-		<li><a href='https://drive.google.com/open?id=1qOEtP04hv4hMoAb0bfdc9JPb-AIsLpUm1hnUZMbOq9o'>3주차 PPT	👨‍💻</a></li>
+		<li><a href='https://drive.google.com/file/d/1gzftGJSuwXvvLNdj2Hs1Xe4lHBSU8BcX/view'>2주차 기술공유	👨‍💻</a></li>
+		<li><a href='https://drive.google.com/open?id=1qOEtP04hv4hMoAb0bfdc9JPb-AIsLpUm1hnUZMbOq9o'>3주차 기술공유	👨‍💻</a></li>
+		<li><a href='https://github.com/connect-foundation/2019-06/wiki/MySQL%EC%9D%98-%EC%95%94%ED%98%B8%ED%99%94-%EB%B0%8F-%EC%95%95%EC%B6%95-%ED%95%A8%EC%88%98'>4주차 기술공유	👨‍💻</a></li>
+
 	</ul>
 </details>
